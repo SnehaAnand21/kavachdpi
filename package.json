@@ -1,0 +1,17 @@
+{
+  "name": "kavachdpi",
+  "version": "1.0.0",
+  "description": "KavachDPI: Cryptographic Mandate & AI-Resilient Zero-Trust Firewall for Autonomous Agents on India's Digital Public Infrastructure (UPI, ONDC, ABDM)",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/kavachdpi.test.js",
+    "bench": "node src/benchmark/run_benchmarks.js"
+  },
+  "author": "Team ThinkSync (Leader: Sneha A) — Build 2036",
+  "license": "MIT"
+}

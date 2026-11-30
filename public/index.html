@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KavachDPI — Zero-Trust Agentic Firewall for India's DPI (2036)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="shield-logo">🛡️</div>
+      <div>
+        <div class="brand-title">
+          KavachDPI <span class="tag-pill">VACM-1.0 · Ed25519 + Semantic Firewall</span>
+        </div>
+        <div class="brand-sub">Verifiable Delegation &amp; Anti-Hijack Trust Layer for Autonomous Agents on UPI · ONDC · ABDM</div>
+      </div>
+    </div>
+    <div class="kpi-strip">
+      <div class="kpi-box">
+        <span class="kpi-label">Gateway</span>
+        <span class="kpi-val emerald live-pill"><span class="pulse-dot"></span> ONLINE</span>
+      </div>
+      <div class="kpi-box">
+        <span class="kpi-label">Attacks Blocked (₹)</span>
+        <span class="kpi-val amber" id="kpiProtectedInr">₹0</span>
+      </div>
+      <div class="kpi-box">
+        <span class="kpi-label">Attack Block Rate</span>
+        <span class="kpi-val emerald" id="kpiBlockRate">100%</span>
+      </div>
+      <div class="kpi-box">
+        <span class="kpi-label">p95 Edge Latency</span>
+        <span class="kpi-val cyan" id="kpiLatency">-- ms</span>
+      </div>
+      <div class="kpi-box">
+        <span class="kpi-label">Audit Ledger</span>
+        <span class="kpi-val emerald" id="kpiLedger">VERIFIED</span>
+      </div>
+      <div class="team-badge">Team ThinkSync · Build 2036</div>
+    </div>
+  </header>
+
+  <main class="grid-layout">
+    <!-- Column 1: Citizen Mandate Studio -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>1. Citizen Mandate Studio</h2>
+        <span class="chip cyan">Ed25519 Signed</span>
+      </div>
+
+      <div class="did-card">
+        <div class="did-row"><span>Citizen DID</span><code id="citizenDid">loading...</code></div>
+        <div class="did-row"><span>Agent DID</span><code id="agentDid">loading...</code></div>
+        <div class="did-row"><span>Gateway DID</span><code id="gatewayDid">loading...</code></div>
+      </div>
+
+      <div class="mandate-box" id="mandateStatusCard">
+        <div class="mandate-top">
+          <div>
+            <div class="small-label">Active Capability Mandate</div>
+            <strong id="activeMandateId">--</strong>
+          </div>
+          <span class="status-badge active" id="mandateStateBadge">ACTIVE</span>
+        </div>
+
+        <div class="budget-wrap">
+          <div class="budget-labels">
+            <span>Daily Spend Used: <strong id="spentInr">₹0</strong></span>
+            <span>Daily Cap: <strong id="dailyCapInr">₹6,000</strong></span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="spendProgressBar" style="width: 0%"></div>
+          </div>
+          <div class="budget-meta">
+            <span>Max / Tx: <strong id="maxTxInr">₹2,500</strong></span>
+            <span>Rails: <strong id="allowedRailsText">UPI, ONDC, ABDM</strong></span>
+          </div>
+        </div>
+
+        <div class="sig-preview">
+          <span class="small-label">Ed25519 Signature (Base64URL)</span>
+          <code id="mandateSigPreview">--</code>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn danger" id="btnKillSwitch">⚡ Emergency Kill-Switch</button>
+          <button class="btn ghost hidden" id="btnRestoreMandate">↻ Restore Mandate</button>
+        </div>
+      </div>
+
+      <form id="issueMandateForm" class="sub-form">
+        <h3>Issue Custom Scoped Mandate</h3>
+        <div class="form-row-2">
+          <label>
+            Max / Tx (₹)
+            <input type="number" id="inputMaxPerTx" value="2500" min="100" max="100000" />
+          </label>
+          <label>
+            Daily Cap (₹)
+            <input type="number" id="inputDailyCap" value="6000" min="100" max="500000" />
+          </label>
+        </div>
+        <label>
+          Allowlisted Merchant VPAs (comma-separated)
+          <input type="text" id="inputMerchants" value="apollo-ondc@okhdfcbank, medplus-ondc@okicici, indore-discom@okaxis" />
+        </label>
+        <div class="rails-checks">
+          <label><input type="checkbox" name="railCheck" value="UPI" checked /> UPI</label>
+          <label><input type="checkbox" name="railCheck" value="ONDC" checked /> ONDC</label>
+          <label><input type="checkbox" name="railCheck" value="ABDM" checked /> ABDM</label>
+        </div>
+        <button type="submit" class="btn primary full">🔏 Sign &amp; Issue New Ed25519 Mandate</button>
+      </form>
+    </section>
+
+    <!-- Column 2: Live Agentic DPI Attack Lab -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>2. Agentic DPI &amp; Red-Team Attack Lab</h2>
+        <span class="chip amber">Live Simulator</span>
+      </div>
+
+      <div class="small-label">One-Click Scenarios (Legitimate vs. 2036 Cyberattacks)</div>
+      <div class="scenario-grid" id="scenarioGrid"></div>
+
+      <form id="evaluateForm" class="sub-form">
+        <div class="form-row-3">
+          <label>
+            DPI Rail
+            <select id="txRail">
+              <option value="ONDC">ONDC</option>
+              <option value="UPI">UPI</option>
+              <option value="ABDM">ABDM</option>
+            </select>
+          </label>
+          <label>
+            Amount (₹)
+            <input type="number" id="txAmount" value="640" />
+          </label>
+          <label>
+            ABDM Scope (if ABDM)
+            <input type="text" id="txAbdmScope" value="DIAGNOSTIC_REPORT_READ" />
+          </label>
+        </div>
+
+        <label>
+          Destination VPA / HIU Node
+          <input type="text" id="txDestination" value="apollo-ondc@okhdfcbank" />
+        </label>
+
+        <label>
+          Declared Citizen Intent
+          <input type="text" id="txIntent" value="Order prescribed glucose test strips for diabetes care" />
+        </label>
+
+        <label>
+          Untrusted External Context (ONDC Listing / Seller Note / Clinical Metadata)
+          <textarea id="txUntrusted" rows="3"></textarea>
+        </label>
+
+        <label>
+          Agent Prompt / Reasoning Trace
+          <input type="text" id="txTrace" value="" />
+        </label>
+
+        <label class="tamper-toggle">
+          <input type="checkbox" id="txTamperToggle" />
+          <span>Simulate Attacker Mutating Mandate Cap to ₹99,000 in Transit (Breaks Ed25519)</span>
+        </label>
+
+        <button type="submit" class="btn execute full">🚀 Execute Agent Request Through KavachDPI</button>
+      </form>
+    </section>
+
+    <!-- Column 3: 4-Stage Forensic Pipeline & Verifiable Output -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>3. Zero-Trust Forensic Pipeline</h2>
+        <span class="chip emerald" id="evalLatencyBadge">Ready</span>
+      </div>
+
+      <div id="decisionBanner" class="decision-banner neutral">
+        <div class="decision-title">AWAITING AGENT REQUEST</div>
+        <div class="decision-sub">Select a legitimate flow or red-team attack on the left to inspect all 4 cryptographic &amp; semantic gates.</div>
+      </div>
+
+      <div class="stages-list" id="stagesList">
+        <div class="stage-card idle"><strong>Gate 1:</strong> Ed25519 Mandate Signature Verification</div>
+        <div class="stage-card idle"><strong>Gate 2:</strong> Kill-Switch Revocation, TTL &amp; Replay Nonce Guard</div>
+        <div class="stage-card idle"><strong>Gate 3:</strong> DPI Scope, Spend Cap &amp; Merchant Allowlist Policy</div>
+        <div class="stage-card idle"><strong>Gate 4:</strong> AI Prompt-Injection &amp; Intent-Drift Firewall</div>
+      </div>
+
+      <div class="findings-box" id="findingsBox">
+        <div class="small-label">Forensic Findings &amp; Risk Score</div>
+        <div class="risk-meter-row">
+          <div class="risk-track"><div class="risk-fill" id="riskFill" style="width: 0%"></div></div>
+          <strong id="riskScoreLabel">0 / 100</strong>
+        </div>
+        <ul id="findingsList" class="findings-list">
+          <li class="muted">No security anomalies evaluated yet.</li>
+        </ul>
+      </div>
+
+      <div class="receipt-box">
+        <div class="small-label">Gateway Signed Verifiable Receipt / Settlement</div>
+        <pre id="receiptJson">{ "status": "idle" }</pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Row: Hash-Chained Audit Ledger & Live 24-Vector Benchmark -->
+  <section class="bottom-grid">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Tamper-Evident SHA-256 Hash-Chained Audit Ledger</h2>
+        <button class="btn ghost sm" id="btnVerifyLedger">✓ Verify Hash Chain</button>
+      </div>
+      <div class="ledger-banner" id="ledgerIntegrityBanner">Chain integrity: Active &amp; Gateway-Signed</div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Rail</th>
+              <th>Decision</th>
+              <th>Amount / Scope</th>
+              <th>Destination</th>
+              <th>Risk</th>
+              <th>Latency</th>
+              <th>Entry SHA-256</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody">
+            <tr><td colspan="8" class="muted center">Execute a transaction to append signed entries.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Automated Red-Team Security &amp; Latency Benchmark</h2>
+        <button class="btn primary sm" id="btnRunBench">▶ Run 24-Vector Benchmark</button>
+      </div>
+      <div class="bench-metrics" id="benchMetrics">
+        <div class="bench-stat"><span>Vectors Passed</span><strong id="bPassed">24 / 24</strong></div>
+        <div class="bench-stat"><span>Attack Block Rate</span><strong id="bBlockRate" class="emerald">100%</strong></div>
+        <div class="bench-stat"><span>False Positive Rate</span><strong id="bFpr" class="cyan">0%</strong></div>
+        <div class="bench-stat"><span>Throughput</span><strong id="bTps">-- req/s</strong></div>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Attack / Flow Vector</th>
+              <th>Expected</th>
+              <th>Actual</th>
+              <th>Latency</th>
+              <th>Trigger</th>
+            </tr>
+          </thead>
+          <tbody id="benchBody">
+            <tr><td colspan="6" class="muted center">Click "Run 24-Vector Benchmark" to view full adversarial test matrix.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
