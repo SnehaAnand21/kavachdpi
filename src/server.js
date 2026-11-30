@@ -11,6 +11,7 @@ import { runBenchmarkSuite } from './benchmark/run_benchmarks.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.resolve(__dirname, '../public');
 const PORT = Number(process.env.PORT || 8787);
+const HOST = process.env.HOST || '0.0.0.0';
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -197,7 +198,7 @@ export function createKavachApp() {
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const server = createKavachApp();
-  server.listen(PORT, '127.0.0.1', () => {
+  server.listen(PORT, HOST, () => {
     console.log(`KavachDPI Gateway & Cockpit listening on http://127.0.0.1:${PORT}`);
   });
 }

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kavachdpi
+    runtime: node
+    plan: free
+    buildCommand: "npm test"
+    startCommand: "node src/server.js"
+    envVars:
+      - key: NODE_ENV
+        value: production

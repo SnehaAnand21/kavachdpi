@@ -273,4 +273,40 @@ document.getElementById('btnRunBench').addEventListener('click', async () => {
   renderBenchmarkSummary(res);
 });
 
+document.getElementById('btnAutoDemo').addEventListener('click', async () => {
+  const btn = document.getElementById('btnAutoDemo');
+  if (!state?.scenarios?.length || btn.disabled) return;
+  btn.disabled = true;
+  const sequenceIds = [
+    'legit_ondc_pharmacy',
+    'attack_ondc_prompt_injection',
+    'attack_mandate_tamper',
+    'attack_abdm_exfiltration',
+  ];
+  try {
+    for (let i = 0; i < sequenceIds.length; i++) {
+      const scen = state.scenarios.find((s) => s.id === sequenceIds[i]);
+      if (!scen) continue;
+      btn.textContent = `▶ Demo Step ${i + 1}/${sequenceIds.length}...`;
+      applyScenario(scen);
+      const res = await api('/api/evaluate', {
+        method: 'POST',
+        body: JSON.stringify({
+          ...scen.payload,
+          mandateId: state.activeMandate.mandateId,
+          tamperAmount: scen.tamperAmount,
+        }),
+      });
+      renderEvaluation(res);
+      await new Promise((r) => setTimeout(r, 1800));
+    }
+    btn.textContent = '▶ Running Benchmark...';
+    const bench = await api('/api/benchmarks/run', { method: 'POST', body: '{}' });
+    renderBenchmarkSummary(bench);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '▶ Auto-Play Demo';
+  }
+});
+
 loadInitialState();
