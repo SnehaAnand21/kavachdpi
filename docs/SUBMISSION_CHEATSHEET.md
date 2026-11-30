@@ -30,7 +30,8 @@ Select:
 
 ---
 
-## 5. Before Uploading the PDF Deck (`docs/Build_2036_KavachDPI_ThinkSync.pdf`)
-1. Push `kavachdpi/` to a **Public GitHub repository**.
-2. Record your 2-minute demo video and upload it (Unlisted YouTube / public Google Drive link).
-3. Open `docs/Build_2036_KavachDPI_ThinkSync.pptx` (Slide 13) to paste your real **GitHub URL** and **Demo Video URL** and export to PDF (or upload `Build_2036_KavachDPI_ThinkSync.pdf` directly if you want to customize Slide 13 first!).
+## 5. Final Submission URLs (All Verified Public 200 OK)
+- **GitHub Public Repository Link:** `https://github.com/SnehaAnand21/kavachdpi`
+- **Demo Video Link:** `https://drive.google.com/file/d/1wis2fABM1VpWpB1wk-XyKpIlQSSg/view?usp=sharing`
+- **Deployed Link:** `https://snehaanand21.github.io/kavachdpi/`
+- **Solution Deck PDF (<5 MB):** `kavachdpi/Build_2036_KavachDPI_ThinkSync.pdf`

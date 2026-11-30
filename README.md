@@ -4,7 +4,8 @@
 > **Challenge:** Digital Infrastructure (`DPI · Cybersecurity · Cloud · Trust`)  
 > **Team:** ThinkSync | **Team Leader:** Gopika.S  
 > **Solution Deck:** [Build_2036_KavachDPI_ThinkSync.pptx](./Build_2036_KavachDPI_ThinkSync.pptx) · [Build_2036_KavachDPI_ThinkSync.pdf](./Build_2036_KavachDPI_ThinkSync.pdf)  
-> **Live Interactive Prototype (GitHub Pages):** https://snehaanand21.github.io/kavachdpi/ *(Enable `Settings -> Pages -> Source: GitHub Actions`)*
+> **Live Interactive Prototype:** https://snehaanand21.github.io/kavachdpi/  
+> **Demo Video (`Team_ThinkSync_Demovideo_KavachDPI.mp4`):** https://drive.google.com/file/d/1wis2fABM1VpWpB1wk-XyKpIlQSSg/view?usp=sharing
 
 ---
 

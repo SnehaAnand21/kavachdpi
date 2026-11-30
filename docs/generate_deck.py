@@ -318,7 +318,7 @@ SLIDES = [
         "lead": "Complete source code, 24-vector benchmark suite, automated tests, and interactive cockpit:",
         "cards": [
             ("GitHub Public Repository", "https://github.com/SnehaAnand21/kavachdpi\nIncludes full src/, public/, tests/ (5/5 passing), and 24-vector benchmark runner."),
-            ("Demo Video Link", "[Paste your 2-min unlisted YouTube / Drive demo video URL here]\nShows: (1) Ed25519 mandate issuance, (2) Legit ONDC/UPI/ABDM flows, (3) Live ₹48k prompt-injection block, (4) Tamper & Kill-Switch proof."),
+            ("Demo Video & Live Deployed App", "Demo Video: https://drive.google.com/file/d/1wis2fABM1VpWpB1wk-XyKpIlQSSg/view?usp=sharing\nLive Deployed App: https://snehaanand21.github.io/kavachdpi/"),
             ("Local Run Command", "git clone https://github.com/SnehaAnand21/kavachdpi.git && cd kavachdpi\nnpm test && npm run bench && npm start\nOpen http://127.0.0.1:8787"),
         ],
     },
