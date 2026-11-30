@@ -2,7 +2,7 @@
 
 > **Build 2036 (TiE Global Summit Indore × Hack2skill)**  
 > **Challenge:** Digital Infrastructure (`DPI · Cybersecurity · Cloud · Trust`)  
-> **Team:** ThinkSync | **Team Leader:** Sneha A  
+> **Team:** ThinkSync | **Team Leader:** Gopika.S  
 > **Solution Deck:** [Build_2036_KavachDPI_ThinkSync.pptx](./Build_2036_KavachDPI_ThinkSync.pptx) · [Build_2036_KavachDPI_ThinkSync.pdf](./Build_2036_KavachDPI_ThinkSync.pdf)
 
 ---
