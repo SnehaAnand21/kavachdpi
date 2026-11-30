@@ -27,6 +27,14 @@ By **2036**, millions of **autonomous AI agents** will initiate payments, negoti
 
 ---
 
+## Solution Deck (PPT & PDF — Build 2036 Template)
+Both presentation formats follow the official **14-slide Build 2036 (TiE Global Summit Indore × Hack2skill)** template and include generated system architecture, process flow, wireframe, prototype snapshot, and benchmark visuals:
+- **PowerPoint Deck (`.pptx`):** [`Build_2036_KavachDPI_ThinkSync.pptx`](./Build_2036_KavachDPI_ThinkSync.pptx) (`851.8 KB`)
+- **Submission PDF (`.pdf`):** [`Build_2036_KavachDPI_ThinkSync.pdf`](./Build_2036_KavachDPI_ThinkSync.pdf) (`924.1 KB`, ready for Hack2skill upload under 5 MB)
+- **Deck Generator & Diagrams:** [`docs/generate_deck.py`](./docs/generate_deck.py) and [`docs/assets/`](./docs/assets)
+
+---
+
 ## Verified Benchmark Results (`node src/benchmark/run_benchmarks.js`)
 Evaluated across **24 adversarial & legitimate vectors** (8 legitimate UPI/ONDC/ABDM flows + 16 attack vectors) plus **500 stress iterations**:
 - **Overall Accuracy:** `100%` (`24 / 24` passed)
