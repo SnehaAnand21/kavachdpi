@@ -213,7 +213,7 @@ SLIDES = [
         "subtitle": "Verifiable Delegation & AI-Resilient Zero-Trust Firewall for India's DPI (2036)",
         "team_name": "ThinkSync",
         "problem_statement": "Challenge 3: Digital Infrastructure (DPI · Cybersecurity · Cloud · Trust)",
-        "leader": "Sneha A",
+        "leader": "Gopika.S",
     },
     {
         "type": "bullets",
@@ -325,7 +325,7 @@ SLIDES = [
     {
         "type": "thankyou",
         "title": "Thank You",
-        "subtitle": "KavachDPI · Team ThinkSync (Sneha A) · Build Today, Secure the Agentic DPI of 2036.",
+        "subtitle": "KavachDPI · Team ThinkSync (Gopika.S) · Build Today, Secure the Agentic DPI of 2036.",
     },
 ]
 

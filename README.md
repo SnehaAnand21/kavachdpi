@@ -3,7 +3,19 @@
 > **Build 2036 (TiE Global Summit Indore × Hack2skill)**  
 > **Challenge:** Digital Infrastructure (`DPI · Cybersecurity · Cloud · Trust`)  
 > **Team:** ThinkSync | **Team Leader:** Gopika.S  
-> **Solution Deck:** [Build_2036_KavachDPI_ThinkSync.pptx](./Build_2036_KavachDPI_ThinkSync.pptx) · [Build_2036_KavachDPI_ThinkSync.pdf](./Build_2036_KavachDPI_ThinkSync.pdf)
+> **Solution Deck:** [Build_2036_KavachDPI_ThinkSync.pptx](./Build_2036_KavachDPI_ThinkSync.pptx) · [Build_2036_KavachDPI_ThinkSync.pdf](./Build_2036_KavachDPI_ThinkSync.pdf)  
+> **Live Interactive Prototype (GitHub Pages):** https://snehaanand21.github.io/kavachdpi/ *(Enable `Settings -> Pages -> Source: GitHub Actions`)*
+
+---
+
+## Live Prototype Preview (Desktop & Mobile Responsive)
+
+![KavachDPI Live Desktop Cockpit](./docs/assets/live_desktop_cockpit.png)
+
+<p align="center">
+  <img src="./docs/assets/live_mobile_cockpit.png" alt="KavachDPI Responsive Mobile View" width="320" />
+  <img src="./docs/assets/architecture.png" alt="KavachDPI Layered Architecture" width="540" />
+</p>
 
 ---
 

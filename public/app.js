@@ -3,11 +3,20 @@ let selectedScenarioId = null;
 let cumulativeProtectedInr = 0;
 
 async function api(url, options = {}) {
-  const res = await fetch(url, {
-    headers: { 'Content-Type': 'application/json' },
-    ...options,
-  });
-  return res.json();
+  const relUrl = url.startsWith('/') ? `.${url}` : url;
+  try {
+    const res = await fetch(relUrl, {
+      headers: { 'Content-Type': 'application/json' },
+      ...options,
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } catch {
+    if (window.KavachStandalone) {
+      return window.KavachStandalone.handle(url, options);
+    }
+    throw new Error('Backend unavailable');
+  }
 }
 
 function renderMandate(m) {
